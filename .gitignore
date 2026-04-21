@@ -1,0 +1,23 @@
+# Python internals
+__pycache__/
+*.py[cod]
+
+# MacOS noise
+.DS_Store
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Ignores the folder created by your CSVLoggers
+logs/
+
+# Ignores all folders starting with 'checkpoints' 
+checkpoints*/
+
+# Ignores any local CSV files
+*.csv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
